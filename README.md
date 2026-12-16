@@ -1,2 +1,3 @@
-# reservoir-audit-b-4i16mp
-Isolated Reservoir index-path security test; owned fixture, no production targets
+# Isolated Reservoir test fixture
+
+Owned, inert package for a cross-owner index-path validation. No build scripts or executable payloads.
